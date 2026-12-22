@@ -1,2 +1,2 @@
-9368cb8f948791bf45a5fb91e90b6bc733a57866e3dde3905bfa80be81a9e7b1  PoE2Lens-0.9.3-setup-x64.exe
-7d07d31f4253f4319feff48cb7d075eb454cc71aaff4a6ad69e540e35f676588  PoE2Lens-0.9.3-zip-x64.zip
+9bb2ae1d0bf3d282b52aca47caa57adfc6e3b0465786a0cdebab9ec1e2e62368  PoE2Lens-0.9.4-setup-x64.exe
+dc8b09a2a19795c27d35f742f911f3f06fd1fc31bf13df124787913bca7cc554  PoE2Lens-0.9.4-zip-x64.zip
